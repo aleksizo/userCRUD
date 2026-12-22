@@ -37,7 +37,7 @@ public class UserService {
 
     public void updatePassword(String email, UpdatePasswordCommand command) {
         if (command == null || isBlank(command.password())) {
-            throw new NoValidUserDataException("Password must not be blank");
+            throw new NoValidUserDataException("Password can't be empty");
         }
         User user = findUser(email);
         user.setPassword(command.password());
