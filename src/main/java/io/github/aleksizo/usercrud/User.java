@@ -6,16 +6,15 @@ import lombok.Setter;
 
 import java.time.LocalDate;
 
-@Getter
 @AllArgsConstructor
+@Getter
 public class User {
 
     private final String firstName;
     private final String lastName;
     private final String email;
     private final LocalDate birthday;
-    private final String favMeal;
-
+    private String favMeal;
     @Setter
     private String password;
 }

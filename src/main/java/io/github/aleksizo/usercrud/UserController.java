@@ -38,4 +38,5 @@ public class UserController {
     public void deleteUser(@PathVariable("email") String email) {
         userService.deleteUser(email);
     }
+
 }
